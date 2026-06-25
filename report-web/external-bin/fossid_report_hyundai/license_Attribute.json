@@ -1,0 +1,7104 @@
+{
+  "licenseattribute": [
+    {
+      "LICENSE_NAME": "W3C Software Notice and Document License (2015-05-13)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "W3C-20150513"
+    },
+    {
+      "LICENSE_NAME": "Unicode License Agreement - Data Files and Software (2016)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Unicode-DFS-2016"
+    },
+    {
+      "LICENSE_NAME": "Unicode License Agreement - Data Files and Software (2015)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Unicode-DFS-2015"
+    },
+    {
+      "LICENSE_NAME": "OSET Public License version 2.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OSET-PL-2.1"
+    },
+    {
+      "LICENSE_NAME": "Proprietary Commercial License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "X",
+          "3": "X",
+          "4": "X",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": ""
+    },
+    {
+      "LICENSE_NAME": "RSA Message-Digest License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "RSA-MD"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License 2.2.2",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.2.2"
+    },
+    {
+      "LICENSE_NAME": "3dfx Glide License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Glide"
+    },
+    {
+      "LICENSE_NAME": "AMD's plpa_map.c License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AMDPLPA"
+    },
+    {
+      "LICENSE_NAME": "ANTLR Software Rights Notice",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ANTLR-PD"
+    },
+    {
+      "LICENSE_NAME": "Abstyles License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Abstyles"
+    },
+    {
+      "LICENSE_NAME": "Academic Free License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AFL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Academic Free License v1.2",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AFL-1.2"
+    },
+    {
+      "LICENSE_NAME": "Academic Free License v2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AFL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Academic Free License v2.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AFL-2.1"
+    },
+    {
+      "LICENSE_NAME": "Academic Free License v3.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "X",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AFL-3.0"
+    },
+    {
+      "LICENSE_NAME": "Academy of Motion Picture Arts and Sciences BSD",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AMPAS"
+    },
+    {
+      "LICENSE_NAME": "Adaptive Public License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "APL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Adobe Glyph List License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Adobe-Glyph"
+    },
+    {
+      "LICENSE_NAME": "Adobe Postscript AFM License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "APAFML"
+    },
+    {
+      "LICENSE_NAME": "Adobe Systems Incorporated Source Code License Agreement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Adobe-2006"
+    },    
+    {
+      "LICENSE_NAME": "Affero General Public License v1.0 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AGPL-1.0-only"
+    },
+    {
+      "LICENSE_NAME": "Affero General Public License v1.0 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AGPL-1.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "Afmparse License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Afmparse"
+    },
+    {
+      "LICENSE_NAME": "Aladdin Free Public License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Aladdin"
+    },
+    {
+      "LICENSE_NAME": "Amazon Digital Services License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ADSL"
+    },
+    {
+      "LICENSE_NAME": "Apache License 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Apache-1.0"
+    },
+    {
+      "LICENSE_NAME": "Apache License 1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Apache-1.1"
+    },
+    {
+      "LICENSE_NAME": "Apache License 2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Apache-2.0"
+    },
+    {
+      "LICENSE_NAME": "Apple MIT License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AML"
+    },
+    {
+      "LICENSE_NAME": "Apple Public Source License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "APSL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Apple Public Source License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "APSL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Apple Public Source License 1.2",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "APSL-1.2"
+    },
+    {
+      "LICENSE_NAME": "Apple Public Source License 2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "APSL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Artistic License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Artistic-1.0"
+    },
+    {
+      "LICENSE_NAME": "Artistic License 1.0 (Perl)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Artistic-1.0-Perl"
+    },
+    {
+      "LICENSE_NAME": "Artistic License 1.0 w/clause 8",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Artistic-1.0-cl8"
+    },
+    {
+      "LICENSE_NAME": "Artistic License 2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Artistic-2.0"
+    },
+    {
+      "LICENSE_NAME": "Attribution Assurance License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AAL"
+    },
+    {
+      "LICENSE_NAME": "BSD 2-Clause \"Simplified\" License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-2-Clause"
+    },
+    {
+      "LICENSE_NAME": "BSD 2-Clause FreeBSD License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-2-Clause-FreeBSD"
+    },
+    {
+      "LICENSE_NAME": "BSD 2-Clause NetBSD License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-2-Clause-NetBSD"
+    },
+    {
+      "LICENSE_NAME": "BSD 3-Clause \'New\' or \'Revised\' License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-3-Clause"
+    },
+    {
+      "LICENSE_NAME": "BSD 3-Clause Clear License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-3-Clause-Clear"
+    },
+    {
+      "LICENSE_NAME": "BSD 4-Clause \"Original\" or \"Old\" License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-4-Clause"
+    },
+    {
+      "LICENSE_NAME": "BSD Protection License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-Protection"
+    },
+    {
+      "LICENSE_NAME": "BSD Zero Clause License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "0BSD"
+    },
+    {
+      "LICENSE_NAME": "BSD with attribution",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-3-Clause-Attribution"
+    },
+    {
+      "LICENSE_NAME": "BSD-4-Clause (University of California-Specific)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-4-Clause-UC"
+    },
+    {
+      "LICENSE_NAME": "Bahyph License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Bahyph"
+    },
+    {
+      "LICENSE_NAME": "Barr License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Barr"
+    },
+    {
+      "LICENSE_NAME": "Beerware License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Beerware"
+    },
+    {
+      "LICENSE_NAME": "BitTorrent Open Source License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BitTorrent-1.0"
+    },
+    {
+      "LICENSE_NAME": "BitTorrent Open Source License v1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BitTorrent-1.1"
+    },
+    {
+      "LICENSE_NAME": "Boost Software License 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Borceux license",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Borceux"
+    },
+    {
+      "LICENSE_NAME": "CMU License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MIT-CMU"
+    },
+    {
+      "LICENSE_NAME": "CNRI Jython License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CNRI-Jython"
+    },
+    {
+      "LICENSE_NAME": "CNRI Python License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CNRI-Python"
+    },
+    {
+      "LICENSE_NAME": "CNRI Python Open Source GPL Compatible License Agreement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CNRI-Python-GPL-Compatible"
+    },
+    {
+      "LICENSE_NAME": "CUA Office Public License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CUA-OPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Caldera License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Caldera"
+    },
+    {
+      "LICENSE_NAME": "CeCILL Free Software License Agreement v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CECILL-1.0"
+    },
+    {
+      "LICENSE_NAME": "CeCILL Free Software License Agreement v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CECILL-1.1"
+    },
+    {
+      "LICENSE_NAME": "CeCILL Free Software License Agreement v2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CECILL-2.0"
+    },
+    {
+      "LICENSE_NAME": "CeCILL Free Software License Agreement v2.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CECILL-2.1"
+    },
+    {
+      "LICENSE_NAME": "CeCILL-B Free Software License Agreement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CECILL-B"
+    },
+    {
+      "LICENSE_NAME": "CeCILL-C Free Software License Agreement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CECILL-C"
+    },
+    {
+      "LICENSE_NAME": "Clarified Artistic License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ClArtistic"
+    },
+    {
+      "LICENSE_NAME": "Code Project Open License 1.02",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CPOL-1.02"
+    },
+    {
+      "LICENSE_NAME": "Common Development and Distribution License 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CDDL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Common Development and Distribution License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CDDL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Common Public Attribution License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CPAL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Common Public License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Computer Associates Trusted Open Source License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CATOSL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Condor Public License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Condor-1.1"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution 1.0 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-1.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution 2.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-2.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution 2.5 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-2.5"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution 3.0 Unported",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-3.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution 4.0 International",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-4.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution No Derivatives 1.0 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "X",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-ND-1.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution No Derivatives 2.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-ND-2.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution No Derivatives 2.5 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "X",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-ND-2.5"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution No Derivatives 3.0 Unported",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "X",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-ND-3.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution No Derivatives 4.0 International",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "X",
+          "3": "X",
+          "4": "X",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-ND-4.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial 1.0 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-1.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial 2.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-2.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial 2.5 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-2.5"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial 3.0 Unported",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-3.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial 4.0 International",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-4.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial No Derivatives 1.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-ND-1.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial No Derivatives 2.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-ND-2.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial No Derivatives 2.5 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-ND-2.5"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial No Derivatives 3.0 Unported",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "X",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-ND-3.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "X",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-ND-4.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial Share Alike 1.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-SA-1.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial Share Alike 2.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-SA-2.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial Share Alike 2.5 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-SA-2.5"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial Share Alike 3.0 Unported",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-SA-3.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Share Alike 1.0 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-SA-1.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Share Alike 2.0 Generic",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-SA-2.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Share Alike 2.5 Generic",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-SA-2.5"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Share Alike 3.0 Unported",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": ""
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Attribution Share Alike 4.0 International",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC-BY-SA-4.0"
+    },
+    {
+      "LICENSE_NAME": "Creative Commons Zero v1.0 Universal",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CC0-1.0"
+    },
+    {
+      "LICENSE_NAME": "Crossword License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Crossword"
+    },
+    {
+      "LICENSE_NAME": "CrystalStacker License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "CrystalStacker"
+    },
+    {
+      "LICENSE_NAME": "Cube License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Cube"
+    },
+    {
+      "LICENSE_NAME": "DOC License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "DOC"
+    },
+    {
+      "LICENSE_NAME": "DSDP License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "DSDP"
+    },
+    {
+      "LICENSE_NAME": "Deutsche Freie Software Lizenz",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "D-FSL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Do What The F*ck You Want To Public License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "WTFPL"
+    },
+    {
+      "LICENSE_NAME": "Dotseqn License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Dotseqn"
+    },
+    {
+      "LICENSE_NAME": "EU DataGrid Software License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EUDatagrid"
+    },
+    {
+      "LICENSE_NAME": "Eclipse Public License 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Eclipse Public License 2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EPL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Educational Community License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ECL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Educational Community License v2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ECL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Eiffel Forum License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EFL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Eiffel Forum License v2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EFL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Enlightenment License (e16)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MIT-advertising"
+    },
+    {
+      "LICENSE_NAME": "Entessa Public License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Entessa"
+    },
+    {
+      "LICENSE_NAME": "Erlang Public License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ErlPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "European Union Public License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EUPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "European Union Public License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "EUPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Eurosym License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Eurosym"
+    },
+    {
+      "LICENSE_NAME": "FSF Unlimited License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "FSFUL"
+    },
+    {
+      "LICENSE_NAME": "FSF Unlimited License (with License Retention)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "FSFULLR"
+    },
+    {
+      "LICENSE_NAME": "Fair License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Fair"
+    },
+    {
+      "LICENSE_NAME": "Frameworx Open License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Frameworx-1.0"
+    },
+    {
+      "LICENSE_NAME": "FreeImage Public License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "FreeImage"
+    },
+    {
+      "LICENSE_NAME": "Freetype Project License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "FTL"
+    },
+    {
+      "LICENSE_NAME": "GL2PS License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GL2PS"
+    },
+    {
+      "LICENSE_NAME": "GNU Affero General Public License v3.0 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AGPL-3.0-only"
+    },
+    {
+      "LICENSE_NAME": "GNU Affero General Public License v3.0 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "AGPL-3.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU Free Documentation License v1.1 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GFDL-1.1-only"
+    },
+    {
+      "LICENSE_NAME": "GNU Free Documentation License v1.1 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GFDL-1.1-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU Free Documentation License v1.2 only",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GFDL-1.2-only"
+    },
+    {
+      "LICENSE_NAME": "GNU Free Documentation License v1.2 or later",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GFDL-1.2-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU Free Documentation License v1.3 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GFDL-1.3-only"
+    },
+
+    {
+      "LICENSE_NAME": "GNU Free Documentation License v1.3 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GFDL-1.3-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v1.0 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-1.0-only"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v1.0 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-1.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-only"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 w/Autoconf exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-with-autoconf-exceptio"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 w/Bison exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-with-bison-exception"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 w/Classpath exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-with-classpath-exception"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 w/Font exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-with-font-exception"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v2.0 w/GCC Runtime Library exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-2.0-with-GCC-exception"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v3.0 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-3.0-only"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v3.0 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-3.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v3.0 w/Autoconf exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-3.0-with-autoconf-exception"
+    },
+    {
+      "LICENSE_NAME": "GNU General Public License v3.0 w/GCC Runtime Library exception",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "GPL-3.0-with-GCC-exception"
+    },
+    {
+      "LICENSE_NAME": "GNU Lesser General Public License v2.1 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPL-2.1-only"
+    },
+    {
+      "LICENSE_NAME": "GNU Lesser General Public License v2.1 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPL-2.1-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU Lesser General Public License v3.0 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPL-3.0-only"
+    },
+    {
+      "LICENSE_NAME": "GNU Lesser General Public License v3.0 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "O",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPL-3.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "GNU Library General Public License v2 only",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPL-2.0-only"
+    },
+    {
+      "LICENSE_NAME": "GNU Library General Public License v2 or later",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPL-2.0-or-later"
+    },
+    {
+      "LICENSE_NAME": "Giftware License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Giftware"
+    },
+    {
+      "LICENSE_NAME": "Glulxe License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Glulxe"
+    },
+    {
+      "LICENSE_NAME": "Haskell Language Report License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "HaskellReport"
+    },
+    {
+      "LICENSE_NAME": "Historical Permission Notice and Disclaimer",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "HPND"
+    },
+    {
+      "LICENSE_NAME": "IBM PowerPC Initialization and Boot Software",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "IBM-pibs"
+    },
+    {
+      "LICENSE_NAME": "IBM Public License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "IPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "ICU License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ICU"
+    },
+    {
+      "LICENSE_NAME": "IPA Font License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "IPA"
+    },
+    {
+      "LICENSE_NAME": "ISC License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ISC"
+    },
+    {
+      "LICENSE_NAME": "ImageMagick License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ImageMagick"
+    },
+    {
+      "LICENSE_NAME": "Imlib2 License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Imlib2"
+    },
+    {
+      "LICENSE_NAME": "Independent JPEG Group License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "IJG"
+    },
+    {
+      "LICENSE_NAME": "Info-ZIP License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Info-ZIP"
+    },
+    {
+      "LICENSE_NAME": "Intel ACPI Software License Agreement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Intel-ACPI"
+    },
+    {
+      "LICENSE_NAME": "Intel Open Source License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Intel"
+    },
+    {
+      "LICENSE_NAME": "Interbase Public License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Interbase-1.0"
+    },
+    {
+      "LICENSE_NAME": "JSON License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "JSON"
+    },
+    {
+      "LICENSE_NAME": "JasPer License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "JasPer-2.0"
+    },
+    {
+      "LICENSE_NAME": "LaTeX Project Public License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "LaTeX Project Public License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "LaTeX Project Public License v1.2",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPPL-1.2"
+    },
+    {
+      "LICENSE_NAME": "LaTeX Project Public License v1.3a",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPPL-1.3a"
+    },
+    {
+      "LICENSE_NAME": "LaTeX Project Public License v1.3c",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPPL-1.3c"
+    },
+    {
+      "LICENSE_NAME": "Latex2e License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Latex2e"
+    },
+    {
+      "LICENSE_NAME": "Lawrence Berkeley National Labs BSD variant license",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "BSD-3-Clause-LBNL"
+    },
+    {
+      "LICENSE_NAME": "Leptonica License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Leptonica"
+    },
+    {
+      "LICENSE_NAME": "Lesser General Public License For Linguistic Resources",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LGPLLR"
+    },
+    {
+      "LICENSE_NAME": "Lucent Public License Version 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Lucent Public License v1.02",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "LPL-1.02"
+    },
+    {
+      "LICENSE_NAME": "MIT +no-false-attribs license",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MITNFA"
+    },
+    {
+      "LICENSE_NAME": "MIT License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MIT"
+    },
+    {
+      "LICENSE_NAME": "MakeIndex License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MakeIndex"
+    },
+    {
+      "LICENSE_NAME": "Matrix Template Library License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MTLL"
+    },
+    {
+      "LICENSE_NAME": "Microsoft Public License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MS-PL"
+    },
+    {
+      "LICENSE_NAME": "Microsoft Reciprocal License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MS-RL"
+    },
+    {
+      "LICENSE_NAME": "MirOS License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MirOS"
+    },
+    {
+      "LICENSE_NAME": "Motosoto License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Motosoto"
+    },
+    {
+      "LICENSE_NAME": "Mozilla Public License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Mozilla Public License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Mozilla Public License 2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MPL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Mozilla Public License 2.0 (no copyleft exception)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MPL-2.0-no-copyleft-exception"
+    },
+    {
+      "LICENSE_NAME": "Multics License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Multics"
+    },
+    {
+      "LICENSE_NAME": "Mup License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Mup"
+    },
+    {
+      "LICENSE_NAME": "NASA Open Source Agreement 1.3",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NASA-1.3"
+    },
+    {
+      "LICENSE_NAME": "NRL License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NRL"
+    },
+    {
+      "LICENSE_NAME": "NTP License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NTP"
+    },
+    {
+      "LICENSE_NAME": "Naumen Public License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Naumen"
+    },
+    {
+      "LICENSE_NAME": "Net Boolean Public License v1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NBPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "NetCDF license",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NetCDF"
+    },
+    {
+      "LICENSE_NAME": "Nethack General Public License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "SLEEPYCAT"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NGPL"
+    },
+    {
+      "LICENSE_NAME": "Netizen Open Source License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NOSL"
+    },
+    {
+      "LICENSE_NAME": "Netscape Public License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Netscape Public License v1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Newsletr License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Newsletr"
+    },
+    {
+      "LICENSE_NAME": "No Limit Public License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NLPL"
+    },
+    {
+      "LICENSE_NAME": "Nokia Open Source License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Nokia"
+    },
+    {
+      "LICENSE_NAME": "Non-Profit Open Software License 3.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NPOSL-3.0"
+    },
+    {
+      "LICENSE_NAME": "Noweb License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Noweb"
+    },
+    {
+      "LICENSE_NAME": "Nunit",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Nunit"
+    },
+    {
+      "LICENSE_NAME": "OCLC Research Public License 2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OCLC-2.0"
+    },
+    {
+      "LICENSE_NAME": "ODC Open Database License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "O",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ODbL-1.0"
+    },
+    {
+      "LICENSE_NAME": "ODC Public Domain Dedication & License 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "PDDL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Open CASCADE Technology Public License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OCCT-PL"
+    },
+    {
+      "LICENSE_NAME": "Open Group Test Suite License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OGTSL"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-1.1"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v1.2",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-1.2"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v1.3",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-1.3"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v1.4",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-1.4"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.0 (or possibly 2.0A and 2.0B)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.0"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.0.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.0.1"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.1"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.2",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.2"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.2.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.2.1"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.3",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.3"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.4",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.4"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.5",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.5"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.6",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.6"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.7",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.7"
+    },
+    {
+      "LICENSE_NAME": "Open LDAP Public License v2.8",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OLDAP-2.8"
+    },
+    {
+      "LICENSE_NAME": "Open Market License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OML"
+    },
+    {
+      "LICENSE_NAME": "Open Public License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Open Software License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OSL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Open Software License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OSL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Open Software License 2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OSL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Open Software License 2.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OSL-2.1"
+    },
+    {
+      "LICENSE_NAME": "Open Software License 3.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OSL-3.0"
+    },
+    {
+      "LICENSE_NAME": "OpenSSL Combined License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OpenSSL"
+    },
+    {
+      "LICENSE_NAME": "OpenSSL License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OpenSSL"
+    },
+    {
+      "LICENSE_NAME": "PHP License v3.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "PHP-3.0"
+    },
+    {
+      "LICENSE_NAME": "PHP License v3.01",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "PHP-3.01"
+    },
+    {
+      "LICENSE_NAME": "Plexus Classworlds License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Plexus"
+    },
+    {
+      "LICENSE_NAME": "PostgreSQL License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "PostgreSQL"
+    },
+    {
+      "LICENSE_NAME": "Python License 2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Python-2.0"
+    },
+    {
+      "LICENSE_NAME": "Q Public License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "QPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Qhull License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Qhull"
+    },
+    {
+      "LICENSE_NAME": "Rdisc License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Rdisc"
+    },
+    {
+      "LICENSE_NAME": "RealNetworks Public Source License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "RPSL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Reciprocal Public License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "RPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Reciprocal Public License 1.5",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "RPL-1.5"
+    },
+    {
+      "LICENSE_NAME": "Red Hat eCos Public License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "RHeCos-1.1"
+    },
+    {
+      "LICENSE_NAME": "Ricoh Source Code Public License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "RSCPL"
+    },
+    {
+      "LICENSE_NAME": "Ruby License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Ruby"
+    },
+    {
+      "LICENSE_NAME": "SCEA Shared Source License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SCEA"
+    },
+    {
+      "LICENSE_NAME": "SGI Free Software License B v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SGI-B-1.0"
+    },
+    {
+      "LICENSE_NAME": "SGI Free Software License B v1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SGI-B-1.1"
+    },
+    {
+      "LICENSE_NAME": "SGI Free Software License B v2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SGI-B-2.0"
+    },
+    {
+      "LICENSE_NAME": "SIL Open Font License 1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OFL-1.0-no-RFN"
+    },
+    {
+      "LICENSE_NAME": "SIL Open Font License 1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "OFL-1.1-RFN"
+    },
+    {
+      "LICENSE_NAME": "SNIA Public License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SNIA"
+    },
+    {
+      "LICENSE_NAME": "Sax Public Domain Notice",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SAX-PD"
+    },
+    {
+      "LICENSE_NAME": "Saxpath License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Saxpath"
+    },
+    {
+      "LICENSE_NAME": "Scheme Widget Library (SWL) Software License Agreement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SWL"
+    },
+    {
+      "LICENSE_NAME": "Sendmail License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Sendmail"
+    },
+    {
+      "LICENSE_NAME": "Simple Public License 2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SimPL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Sleepycat License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "SLEEPYCAT"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Sleepycat"
+    },
+    {
+      "LICENSE_NAME": "Spencer License 86",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Spencer-86"
+    },
+    {
+      "LICENSE_NAME": "Spencer License 94",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Spencer-94"
+    },
+    {
+      "LICENSE_NAME": "Spencer License 99",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Spencer-99"
+    },
+    {
+      "LICENSE_NAME": "Standard ML of New Jersey License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SMLNJ"
+    },
+    {
+      "LICENSE_NAME": "SugarCRM Public License v1.1.3",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "EPL_CPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SugarCRM-1.1.3"
+    },
+    {
+      "LICENSE_NAME": "Sun Industry Standards Source License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SISSL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Sun Industry Standards Source License v1.2",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SISSL-1.2"
+    },
+    {
+      "LICENSE_NAME": "Sun Public License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "O",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "SPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Sybase Open Watcom Public License 1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Watcom-1.0"
+    },
+    {
+      "LICENSE_NAME": "TCL/TK License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "TCL"
+    },
+    {
+      "LICENSE_NAME": "TCP Wrappers License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "TCP-wrappers"
+    },
+    {
+      "LICENSE_NAME": "TMate Open Source License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "TMate"
+    },
+    {
+      "LICENSE_NAME": "TORQUE v2.5+ Software License v1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "TORQUE-1.1"
+    },
+    {
+      "LICENSE_NAME": "The Unlicense",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Unlicense"
+    },
+    {
+      "LICENSE_NAME": "Trusster Open Source License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "SLEEPYCAT"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "TOSL"
+    },
+    {
+      "LICENSE_NAME": "Unicode Terms of Use",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Unicode-TOU"
+    },
+    {
+      "LICENSE_NAME": "Unspecified",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Unspecified"
+    },
+    {
+      "LICENSE_NAME": "Universal Permissive License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "UPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "University of Illinois/NCSA Open Source License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "NCSA"
+    },
+    {
+      "LICENSE_NAME": "VOSTROM Public License for Open Source",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "VOSTROM"
+    },
+    {
+      "LICENSE_NAME": "Vim License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Vim"
+    },
+    {
+      "LICENSE_NAME": "Vovida Software License v1.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "VSL-1.0"
+    },
+    {
+      "LICENSE_NAME": "W3C Software Notice and License (1998-07-20)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "W3C-19980720"
+    },
+    {
+      "LICENSE_NAME": "W3C Software Notice and License (2002-12-31)",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "W3C"
+    },
+    {
+      "LICENSE_NAME": "Wsuipa License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Wsuipa"
+    },
+    {
+      "LICENSE_NAME": "X.Net License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Xnet"
+    },
+    {
+      "LICENSE_NAME": "X11 License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "X11"
+    },
+    {
+      "LICENSE_NAME": "XFree86 License 1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "X",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "XFree86-1.1"
+    },
+    {
+      "LICENSE_NAME": "XPP License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "xpp"
+    },
+    {
+      "LICENSE_NAME": "XSkat License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "XSkat"
+    },
+    {
+      "LICENSE_NAME": "Xerox License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Xerox"
+    },
+    {
+      "LICENSE_NAME": "Yahoo! Public License v1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "YPL-1.0"
+    },
+    {
+      "LICENSE_NAME": "Yahoo! Public License v1.1",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "YPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Zed License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Zed"
+    },
+    {
+      "LICENSE_NAME": "Zend License v2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Zend-2.0"
+    },
+    {
+      "LICENSE_NAME": "Zimbra Public License v1.3",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Zimbra-1.3"
+    },
+    {
+      "LICENSE_NAME": "Zimbra Public License v1.4",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Zimbra-1.4"
+    },
+    {
+      "LICENSE_NAME": "Zope Public License 1.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ZPL-1.1"
+    },
+    {
+      "LICENSE_NAME": "Zope Public License 2.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ZPL-2.0"
+    },
+    {
+      "LICENSE_NAME": "Zope Public License 2.1",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "ZPL-2.1"
+    },
+    {
+      "LICENSE_NAME": "bzip2 and libbzip2 License v1.0.5",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "bzip2-1.0.5"
+    },
+    {
+      "LICENSE_NAME": "bzip2 and libbzip2 License v1.0.6",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "bzip2-1.0.6"
+    },
+    {
+      "LICENSE_NAME": "curl License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "curl"
+    },
+    {
+      "LICENSE_NAME": "diffmark license",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "diffmark"
+    },
+    {
+      "LICENSE_NAME": "dvipdfm License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "dvipdfm"
+    },
+    {
+      "LICENSE_NAME": "eCos license version 2.0",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "O",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "eCos-2.0"
+    },
+    {
+      "LICENSE_NAME": "eGenix.com Public License 1.1.0",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "eGenix"
+    },
+    {
+      "LICENSE_NAME": "enna License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MIT-enna"
+    },
+    {
+      "LICENSE_NAME": "feh License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "MIT-feh"
+    },
+    {
+      "LICENSE_NAME": "gSOAP Public License v1.3b",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "O",
+          "5": "O",
+          "6": "O",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "MPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "gSOAP-1.3b"
+    },
+    {
+      "LICENSE_NAME": "gnuplot License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "gnuplot"
+    },
+    {
+      "LICENSE_NAME": "iMatix Standard Function Library Agreement",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "GPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "iMatix"
+    },
+    {
+      "LICENSE_NAME": "libpng License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Libpng"
+    },
+    {
+      "LICENSE_NAME": "libtiff License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "O",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "libtiff"
+    },
+    {
+      "LICENSE_NAME": "mpich2 License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "mpich2"
+    },
+    {
+      "LICENSE_NAME": "psfrag License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "psfrag"
+    },
+    {
+      "LICENSE_NAME": "psutils License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "psutils"
+    },
+    {
+      "LICENSE_NAME": "wxWindows Library License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "O",
+          "3": "O",
+          "4": "M",
+          "5": "O",
+          "6": "X",
+          "7": "X",
+          "8": "O",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "O",
+          "13": "LGPL"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "WXwindows"
+    },
+    {
+      "LICENSE_NAME": "xinetd License",
+      "DATA": [
+        {
+          "1": "X",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "X",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "xinetd"
+    },
+    {
+      "LICENSE_NAME": "zlib License",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "O",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "Zlib"
+    },
+    {
+      "LICENSE_NAME": "zlib/libpng License with Acknowledgement",
+      "DATA": [
+        {
+          "1": "O",
+          "2": "M",
+          "3": "M",
+          "4": "M",
+          "5": "M",
+          "6": "X",
+          "7": "X",
+          "8": "X",
+          "9": "O",
+          "10": "X",
+          "11": "X",
+          "12": "X",
+          "13": "X"
+        }
+      ],
+      "LICENSE_IDENTIFIER": "zlib-acknowledgement"
+    }
+  ],
+  "licenseCount": "337"
+}

@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOSSID 레포트 자동화 포털</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome 6 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <style>
+        /* ═══════════════════════════════════════════
+           다크 모드 컬러 팔레트
+        ═══════════════════════════════════════════ */
+        :root {
+            --bg-primary:    #0d1117;
+            --bg-secondary:  #161b22;
+            --bg-card:       #1c2128;
+            --bg-card-alt:   #21262d;
+            --bg-terminal:   #080b10;
+            --border-color:  #30363d;
+            --text-primary:  #e6edf3;
+            --text-muted:    #8b949e;
+            --accent-green:  #3fb950;
+            --accent-red:    #f85149;
+            --accent-blue:   #58a6ff;
+            --accent-yellow: #d29922;
+            --accent-purple: #d2a8ff;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+        }
+
+        /* ═══════════════════════════════════════════
+           Navbar
+        ═══════════════════════════════════════════ */
+        .navbar-fossid {
+            background-color: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px 28px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .navbar-brand-text {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            letter-spacing: .02em;
+        }
+        .brand-badge {
+            background: var(--accent-blue);
+            color: #fff;
+            font-size: .62rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 20px;
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        /* 상태 뱃지 */
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: .77rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .status-badge.idle    { background: rgba(139,148,158,.15); color: var(--text-muted); }
+        .status-badge.running { background: rgba(63,185,80,.18);   color: var(--accent-green); }
+        .status-badge.done    { background: rgba(88,166,255,.18);  color: var(--accent-blue); }
+        .status-badge.error   { background: rgba(248,81,73,.18);   color: var(--accent-red); }
+        .status-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+        .status-badge.running .status-dot { animation: pulse 1.2s infinite; }
+        @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.2} }
+
+        /* ═══════════════════════════════════════════
+           카드
+        ═══════════════════════════════════════════ */
+        .card-dark {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+        }
+        .card-header-dark {
+            background-color: var(--bg-card-alt);
+            border-bottom: 1px solid var(--border-color);
+            padding: .8rem 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 12px 12px 0 0;
+        }
+        .card-title-text {
+            font-weight: 600;
+            font-size: .9rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .card-title-text i { color: var(--accent-blue); }
+        .step-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 22px; height: 22px;
+            border-radius: 50%;
+            background: var(--accent-blue);
+            color: #fff;
+            font-size: .7rem;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* ═══════════════════════════════════════════
+           폼 컨트롤
+        ═══════════════════════════════════════════ */
+        .form-label-dark {
+            font-size: .8rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+            display: block;
+        }
+        .form-control-dark {
+            background-color: var(--bg-primary) !important;
+            border: 1px solid var(--border-color) !important;
+            color: var(--text-primary) !important;
+            font-size: .87rem;
+            border-radius: 7px;
+            height: 38px;
+            transition: border-color .15s, box-shadow .15s;
+        }
+        .form-control-dark:focus {
+            background-color: var(--bg-primary) !important;
+            border-color: var(--accent-blue) !important;
+            color: var(--text-primary) !important;
+            box-shadow: 0 0 0 3px rgba(88,166,255,.18) !important;
+        }
+        .form-control-dark::placeholder { color: var(--text-muted); opacity: 1; }
+
+        /* API Key 토글 */
+        .apikey-wrap { position: relative; }
+        .apikey-wrap .form-control-dark { padding-right: 44px; }
+        .btn-eye {
+            position: absolute; right: 1px; top: 1px; bottom: 1px;
+            background: var(--bg-card-alt);
+            border: none;
+            color: var(--text-muted);
+            border-radius: 0 6px 6px 0;
+            padding: 0 12px;
+            z-index: 5;
+            transition: color .15s;
+            cursor: pointer;
+        }
+        .btn-eye:hover { color: var(--text-primary); }
+
+        /* ═══════════════════════════════════════════
+           레포트 타입 선택 카드
+        ═══════════════════════════════════════════ */
+        .report-option {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            background-color: var(--bg-card-alt);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 22px 24px;
+            cursor: pointer;
+            transition: border-color .2s, background .2s, transform .1s;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        .report-option:hover {
+            border-color: var(--accent-blue);
+            background-color: rgba(88,166,255,.07);
+            transform: translateY(-1px);
+        }
+        .report-option.selected {
+            border-color: var(--accent-blue);
+            background-color: rgba(88,166,255,.12);
+        }
+        .report-option input[type="radio"] {
+            width: 20px; height: 20px;
+            accent-color: var(--accent-blue);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .report-name {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            font-family: 'Consolas', 'Courier New', monospace;
+            letter-spacing: .01em;
+        }
+        .report-desc {
+            font-size: .78rem;
+            color: var(--text-muted);
+            margin-top: 3px;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+        .report-icon {
+            font-size: 1.6rem;
+            width: 42px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        /* ═══════════════════════════════════════════
+           실행 버튼
+        ═══════════════════════════════════════════ */
+        .btn-start-big {
+            background: linear-gradient(135deg, #1e6e2e 0%, #3fb950 100%);
+            border: none;
+            color: #fff;
+            font-size: 1.18rem;
+            font-weight: 700;
+            padding: 15px 56px;
+            border-radius: 12px;
+            letter-spacing: .03em;
+            box-shadow: 0 4px 18px rgba(63,185,80,.35);
+            transition: opacity .15s, transform .1s, box-shadow .15s;
+        }
+        .btn-start-big:hover {
+            color: #fff;
+            opacity: .9;
+            transform: translateY(-2px);
+            box-shadow: 0 7px 24px rgba(63,185,80,.45);
+        }
+        .btn-start-big:active {
+            transform: translateY(0);
+            box-shadow: 0 3px 12px rgba(63,185,80,.3);
+        }
+        .btn-start-big:disabled {
+            opacity: .45;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* ═══════════════════════════════════════════
+           터미널
+        ═══════════════════════════════════════════ */
+        #terminal-output {
+            background-color: var(--bg-terminal);
+            color: #c9d1d9;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: .82rem;
+            line-height: 1.8;
+            height: 340px;
+            overflow-y: auto;
+            padding: 16px 22px;
+            border-radius: 0;
+        }
+        #terminal-output::-webkit-scrollbar { width: 6px; }
+        #terminal-output::-webkit-scrollbar-track { background: transparent; }
+        #terminal-output::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 3px; }
+
+        .log-info    { color: #58a6ff; }
+        .log-success { color: #3fb950; }
+        .log-warn    { color: #d29922; }
+        .log-error   { color: #f85149; }
+        .log-muted   { color: #8b949e; }
+        .log-prompt  { color: #d2a8ff; }
+
+        /* 터미널 상단 윈도우 컨트롤 */
+        .terminal-titlebar {
+            background: #1a1f27;
+            border-bottom: 1px solid #0d1117;
+            padding: 8px 14px;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .win-dot {
+            width: 12px; height: 12px;
+            border-radius: 50%;
+        }
+        .win-dot.red    { background: #ff5f57; }
+        .win-dot.yellow { background: #febc2e; }
+        .win-dot.green  { background: #28c840; }
+        .terminal-title {
+            font-size: .74rem;
+            color: var(--text-muted);
+            margin-left: 8px;
+            font-family: monospace;
+        }
+
+        /* ═══════════════════════════════════════════
+           다운로드 버튼
+        ═══════════════════════════════════════════ */
+        .btn-download-excel {
+            background: linear-gradient(135deg, #1c5c27, #2ea043);
+            border: none;
+            color: #fff;
+            font-size: .95rem;
+            font-weight: 700;
+            padding: 11px 28px;
+            border-radius: 8px;
+            transition: opacity .15s, transform .1s, box-shadow .15s;
+            box-shadow: 0 3px 12px rgba(63,185,80,.25);
+        }
+        .btn-download-excel:hover:not(:disabled) {
+            color: #fff;
+            opacity: .88;
+            transform: translateY(-1px);
+            box-shadow: 0 5px 16px rgba(63,185,80,.4);
+        }
+        .btn-download-excel:disabled {
+            opacity: .3;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* ═══════════════════════════════════════════
+           기타
+        ═══════════════════════════════════════════ */
+        .main-content { padding: 26px 0 64px; }
+        .divider-dark { border-color: var(--border-color); }
+
+        .btn-clear {
+            font-size: .75rem;
+            color: var(--text-muted);
+            background: transparent;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 3px 11px;
+            cursor: pointer;
+            transition: border-color .15s, color .15s;
+        }
+        .btn-clear:hover {
+            border-color: var(--accent-blue);
+            color: var(--accent-blue);
+        }
+
+        /* ═══════════════════════════════════════════
+           Project 자동완성 드롭다운
+        ═══════════════════════════════════════════ */
+        .project-ac-wrap { position: relative; z-index: 9999; }
+
+        #project-dropdown,
+        #scan-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            z-index: 9999 !important;
+            background: var(--bg-card);
+            border: 1px solid var(--accent-blue);
+            border-top: none;
+            border-radius: 0 0 7px 7px;
+            display: none;
+            box-shadow: 0 8px 24px rgba(0,0,0,.45);
+        }
+
+        .project-ac-item {
+            padding: 9px 14px;
+            cursor: pointer;
+            font-size: .87rem;
+            color: var(--text-primary);
+            border-bottom: 1px solid var(--border-color);
+            transition: background .1s, color .1s;
+        }
+        .project-ac-item:last-child { border-bottom: none; }
+        .project-ac-item:hover,
+        .project-ac-item.ac-active {
+            background: rgba(88,166,255,.14);
+            color: var(--accent-blue);
+        }
+        .project-ac-msg  { padding: 10px 14px; font-size: .84rem; color: var(--text-muted); }
+        .project-ac-err  { padding: 10px 14px; font-size: .84rem; color: var(--accent-red); }
+
+        /* ═══════════════════════════════════════════
+           Domain 프리셋 드롭다운
+        ═══════════════════════════════════════════ */
+        .domain-ac-wrap { position: relative; z-index: 10000; }
+        .domain-ac-wrap .domain-input-row { position: relative; }
+        .domain-ac-wrap .domain-caret {
+            position: absolute; right: 0; top: 0; bottom: 0;
+            width: 36px; border: none; background: transparent;
+            color: var(--text-muted); cursor: pointer; font-size: .85rem;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .domain-ac-wrap .domain-caret:hover { color: var(--accent-blue); }
+        #domain-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            z-index: 10000;
+            background: var(--bg-card);
+            border: 1px solid var(--accent-blue);
+            border-top: none;
+            border-radius: 0 0 7px 7px;
+            display: none;
+            box-shadow: 0 8px 24px rgba(0,0,0,.45);
+        }
+        .domain-ac-item {
+            padding: 9px 14px;
+            cursor: pointer;
+            font-size: .87rem;
+            color: var(--text-primary);
+            border-bottom: 1px solid var(--border-color);
+            transition: background .1s, color .1s;
+        }
+        .domain-ac-item:last-child { border-bottom: none; }
+        .domain-ac-item:hover { background: rgba(88,166,255,.14); color: var(--accent-blue); }
+    </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════════ -->
+<nav class="navbar-fossid">
+    <div class="d-flex justify-content-between align-items-center">
+        <a href="/" class="navbar-brand-text">
+            <i class="fa-solid fa-shield-halved me-2" style="color:var(--accent-blue)"></i>
+            FOSSID 레포트 자동화 포털
+            <span class="brand-badge">v1.0</span>
+        </a>
+        <div class="d-flex align-items-center gap-3">
+            <span id="process-status" class="status-badge idle">
+                <span class="status-dot"></span>
+                <span id="status-text">대기 중</span>
+            </span>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════════
+     MAIN
+     [Thymeleaf] th:object="${configForm}" 은 백엔드에서 바인딩
+══════════════════════════════════════════════════════ -->
+<div class="container-lg main-content px-4">
+
+    <!--
+    ════════════════════════════════════════════
+    STEP 1 ▌ 설정 및 정보 입력
+    ════════════════════════════════════════════
+    -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card-dark">
+                <div class="card-header-dark">
+                    <span class="card-title-text">
+                        <span class="step-badge">1</span>
+                        <i class="fa-solid fa-server"></i>
+                        설정 및 정보 입력
+                    </span>
+                    <small style="color:var(--text-muted); font-size:.75rem">
+                        <i class="fa-solid fa-circle-info me-1"></i>레포트 생성에 필요한 서버 정보를 입력하세요
+                    </small>
+                </div>
+
+                <!-- [Thymeleaf] th:action="@{/config/save}" th:object="${configForm}" -->
+                <form id="form-config"
+                      th:object="${configForm}"
+                      onsubmit="return false;"
+                      class="p-4">
+
+                    <div class="row g-3">
+
+                        <!-- Domain -->
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <label for="domain" class="form-label-dark">
+                                <i class="fa-solid fa-globe me-1"></i>Domain
+                            </label>
+                            <div class="domain-ac-wrap">
+                                <div class="domain-input-row">
+                                    <input type="text"
+                                           id="domain"
+                                           name="domain"
+                                           th:field="*{domain}"
+                                           class="form-control form-control-dark"
+                                           placeholder="예: fossid.osbc.co.kr"
+                                           autocomplete="off">
+                                    <button type="button" id="domain-caret" class="domain-caret">
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                <div id="domain-dropdown">
+                                    <div class="domain-ac-item" data-value="fossid.osbc.co.kr">fossid.osbc.co.kr</div>
+                                    <div class="domain-ac-item" data-value="www.auditoss.kr">auditoss.kr</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Schema -->
+                        <div class="col-12 col-sm-6 col-lg-2">
+                            <label for="schema" class="form-label-dark">
+                                <i class="fa-solid fa-lock me-1"></i>Schema
+                            </label>
+                            <input type="text"
+                                   id="schema"
+                                   name="schema"
+                                   th:field="*{schema}"
+                                   class="form-control form-control-dark"
+                                   placeholder="https"
+                                   value="https">
+                        </div>
+
+                        <!-- Username -->
+                        <div class="col-12 col-sm-6 col-lg-2">
+                            <label for="username" class="form-label-dark">
+                                <i class="fa-solid fa-user me-1"></i>Username
+                            </label>
+                            <input type="text"
+                                   id="username"
+                                   name="username"
+                                   th:field="*{username}"
+                                   class="form-control form-control-dark"
+                                   placeholder="사용자명"
+                                   value="Hyein">
+                        </div>
+
+                        <!-- API Key -->
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <label for="apiKey" class="form-label-dark">
+                                <i class="fa-solid fa-key me-1"></i>API Key
+                            </label>
+                            <div class="apikey-wrap">
+                                <input type="text"
+                                       id="apiKey"
+                                       name="apiKey"
+                                       th:field="*{apiKey}"
+                                       class="form-control form-control-dark w-100"
+                                       placeholder="API Key를 입력하세요"
+                                       autocomplete="current-password">
+                                <button type="button" class="btn-eye"
+                                        id="btn-toggle-apikey"
+                                        title="표시/숨김">
+                                    <i class="fa-solid fa-eye-slash" id="icon-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Project -->
+                        <div class="col-12 col-sm-6">
+                            <label for="project" class="form-label-dark">
+                                <i class="fa-solid fa-folder-open me-1"></i>Project
+                            </label>
+                            <div class="project-ac-wrap">
+                            <input type="text"
+                                   id="project"
+                                   name="project"
+                                   th:field="*{project}"
+                                   class="form-control form-control-dark"
+                                   placeholder="예: hyundai_2026_Q2"
+                                   autocomplete="off">
+                            </div>
+                        </div>
+
+                        <!-- Scan -->
+                        <div class="col-12 col-sm-6">
+                            <label for="scan" class="form-label-dark">
+                                <i class="fa-solid fa-magnifying-glass me-1"></i>Scan
+                            </label>
+                            <div class="project-ac-wrap">
+                            <input type="text"
+                                   id="scan"
+                                   name="scan"
+                                   th:field="*{scan}"
+                                   class="form-control form-control-dark"
+                                   placeholder="예: scan_20260601"
+                                   autocomplete="off">
+                            <!-- scan code (ID) 별도 보관 — fossid_report_hyundai 전용 -->
+                            <input type="hidden" id="scanCode" name="scanCode">
+                            </div>
+                        </div>
+
+                    </div><!-- /row -->
+                </form>
+            </div>
+        </div>
+    </div><!-- /step 1 -->
+
+
+    <!--
+    ════════════════════════════════════════════
+    STEP 2 ▌ 생성할 레포트 선택 + 실행 버튼
+    ════════════════════════════════════════════
+    -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card-dark">
+                <div class="card-header-dark">
+                    <span class="card-title-text">
+                        <span class="step-badge">2</span>
+                        <i class="fa-solid fa-list-check"></i>
+                        생성할 레포트 선택
+                    </span>
+                    <small style="color:var(--text-muted); font-size:.75rem">
+                        <i class="fa-solid fa-circle-info me-1"></i>4가지 레포트 중 하나를 선택하세요
+                    </small>
+                </div>
+
+                <div class="p-4">
+
+                    <!-- 라디오 카드 4종 -->
+                    <!--
+                        [Thymeleaf] input name="reportType" 은 configForm.reportType 에 바인딩
+                        th:field="*{reportType}" 적용 시 th:value 로 각 value 지정
+                    -->
+                    <div class="row g-3 mb-4">
+
+                        <!-- ① fossid_notice_report -->
+                        <div class="col-12 col-md-6">
+                            <label class="report-option selected" id="label-notice">
+                                <input type="radio"
+                                       name="reportType"
+                                       id="opt-notice"
+                                       value="fossid_notice_report"
+                                       checked
+                                       onchange="syncSelection()">
+                                <span class="report-icon" style="color:var(--accent-blue)">
+                                    <i class="fa-solid fa-file-contract"></i>
+                                </span>
+                                <div>
+                                    <div class="report-name">fossid_notice_report</div>
+                                    <div class="report-desc">오픈소스 고지문(Notice) 자동 생성</div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- ② fossid_report -->
+                        <div class="col-12 col-md-6">
+                            <label class="report-option" id="label-report">
+                                <input type="radio"
+                                       name="reportType"
+                                       id="opt-report"
+                                       value="fossid_report"
+                                       onchange="syncSelection()">
+                                <span class="report-icon" style="color:var(--accent-green)">
+                                    <i class="fa-solid fa-box-open"></i>
+                                </span>
+                                <div>
+                                    <div class="report-name">fossid_report</div>
+                                    <div class="report-desc">FossID 기본 OSS 레포트 생성</div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- ③ fossid_report_hyundai -->
+                        <div class="col-12 col-md-6">
+                            <label class="report-option" id="label-hyundai">
+                                <input type="radio"
+                                       name="reportType"
+                                       id="opt-hyundai"
+                                       value="fossid_report_hyundai"
+                                       onchange="syncSelection()">
+                                <span class="report-icon" style="color:var(--accent-yellow)">
+                                    <i class="fa-solid fa-car"></i>
+                                </span>
+                                <div>
+                                    <div class="report-name">fossid_report_hyundai</div>
+                                    <div class="report-desc">현대자동차 전용 OSS 레포트</div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- ④ hyundai_report_vuln -->
+                        <div class="col-12 col-md-6">
+                            <label class="report-option" id="label-vuln">
+                                <input type="radio"
+                                       name="reportType"
+                                       id="opt-vuln"
+                                       value="hyundai_report_vuln"
+                                       onchange="syncSelection()">
+                                <span class="report-icon" style="color:var(--accent-red)">
+                                    <i class="fa-solid fa-shield-virus"></i>
+                                </span>
+                                <div>
+                                    <div class="report-name">hyundai_report_vuln</div>
+                                    <div class="report-desc">현대자동차 취약점(Vulnerability) 레포트</div>
+                                </div>
+                            </label>
+                        </div>
+
+                    </div><!-- /radio row -->
+
+                    <!-- 🚀 실행 버튼 -->
+                    <div class="text-center pt-2 pb-1">
+                        <button type="button"
+                                class="btn btn-start-big"
+                                id="btn-start">
+                            <i class="fa-solid fa-rocket me-2"></i>레포트 생성 시작
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div><!-- /step 2 -->
+
+
+    <!--
+    ════════════════════════════════════════════
+    STEP 3 ▌ 실시간 로그 + 다운로드
+    ════════════════════════════════════════════
+    -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card-dark">
+                <div class="card-header-dark">
+                    <span class="card-title-text">
+                        <span class="step-badge">3</span>
+                        <i class="fa-solid fa-rectangle-terminal"></i>
+                        실시간 로그
+                    </span>
+                    <button type="button"
+                            class="btn-clear"
+                            id="btn-clear-log">
+                        <i class="fa-solid fa-trash-can me-1"></i>로그 지우기
+                    </button>
+                </div>
+
+                <!-- 터미널 윈도우 컨트롤 바 -->
+                <div class="terminal-titlebar">
+                    <span class="win-dot red"></span>
+                    <span class="win-dot yellow"></span>
+                    <span class="win-dot green"></span>
+                    <span class="terminal-title">fossid-report-portal — bash</span>
+                </div>
+
+                <!-- 터미널 출력 -->
+                <div id="terminal-output">
+                    <div><span class="log-muted">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span></div>
+                    <div><span class="log-prompt"> $</span> <span class="log-info">FOSSID Report Automation Portal v1.0</span></div>
+                    <div><span class="log-muted">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span></div>
+                    <div><span class="log-muted"> ▸</span> 서버 설정을 입력하고 레포트 타입을 선택하세요.</div>
+                    <div><span class="log-muted"> ▸</span> 준비가 되면 <span class="log-success">[ 레포트 생성 시작 ]</span> 버튼을 눌러주세요.</div>
+                    <div><span class="log-muted">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span></div>
+                    <div><span class="log-prompt"> $</span> <span class="log-muted">대기 중...</span><span id="cursor">█</span></div>
+                </div>
+
+                <!-- 다운로드 버튼 영역 -->
+                <div style="border-top: 1px solid var(--border-color);
+                            background: var(--bg-card-alt);
+                            padding: 14px 22px;"
+                     class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+
+                    <small id="download-hint" style="color:var(--text-muted); font-size:.8rem">
+                        <i class="fa-solid fa-circle-info me-1"></i>
+                        레포트 생성 완료 후 다운로드 버튼이 활성화됩니다.
+                    </small>
+
+                    <!--
+                        [Thymeleaf] 다운로드 링크: th:href="@{/report/download}"
+                        또는 JS onclick 으로 fetch 처리
+                    -->
+                    <button type="button"
+                            class="btn btn-download-excel"
+                            id="btn-download"
+                            disabled>
+                        <i class="fa-solid fa-file-excel me-2"></i>엑셀 다운로드
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div><!-- /step 3 -->
+
+</div><!-- /container -->
+
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+/* ══════════════════════════════════════════════════════
+   상태 변수
+══════════════════════════════════════════════════════ */
+let isRunning      = false;
+let lastFileName   = '';   // 완료된 결과 파일명 (다운로드용)
+let lastReportType = '';   // /report/download 경로 특정용
+
+const elBtnStart    = document.getElementById('btn-start');
+const elBtnDownload = document.getElementById('btn-download');
+const elTerminal    = document.getElementById('terminal-output');
+const elStatus      = document.getElementById('process-status');
+const elStatusText  = document.getElementById('status-text');
+const elDownloadHint= document.getElementById('download-hint');
+
+/* ══════════════════════════════════════════════════════
+   XSS 방지용 HTML 이스케이프 (전역)
+══════════════════════════════════════════════════════ */
+function escHtml(str) {
+    return String(str)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/* ══════════════════════════════════════════════════════
+   라디오 선택 시 카드 강조
+══════════════════════════════════════════════════════ */
+function syncSelection() {
+    document.querySelectorAll('.report-option').forEach(function(el) {
+        el.classList.remove('selected');
+    });
+    const checked = document.querySelector('input[name="reportType"]:checked');
+    if (checked) {
+        checked.closest('.report-option').classList.add('selected');
+    }
+}
+
+/* ══════════════════════════════════════════════════════
+   터미널 헬퍼
+══════════════════════════════════════════════════════ */
+function nowStr() {
+    return new Date().toLocaleTimeString('ko-KR', { hour12: false });
+}
+
+function appendLog(level, html) {
+    const colorMap = {
+        INFO:  'log-info',
+        OK:    'log-success',
+        DONE:  'log-success',
+        WARN:  'log-warn',
+        ERROR: 'log-error'
+    };
+    const div = document.createElement('div');
+    const cls = colorMap[level] || 'log-muted';
+    const lvlLabel = level.padEnd(4);
+    div.innerHTML =
+        '<span class="log-muted">[' + nowStr() + ']</span> ' +
+        '<span class="' + cls + '">[' + lvlLabel + ']</span>  ' +
+        html;
+    elTerminal.appendChild(div);
+    elTerminal.scrollTop = elTerminal.scrollHeight;
+}
+
+/* ══════════════════════════════════════════════════════
+   🚀 레포트 생성 시작
+══════════════════════════════════════════════════════ */
+elBtnStart.addEventListener('click', function () {
+    if (isRunning) return;
+
+    // 입력값 수집
+    const reportType = (document.querySelector('input[name="reportType"]:checked') || {}).value || '';
+    const domain     = document.getElementById('domain').value.trim();
+    const schema     = document.getElementById('schema').value.trim();
+    const username   = document.getElementById('username').value.trim();
+    const apiKey     = document.getElementById('apiKey').value.trim();
+    const project    = document.getElementById('project').value.trim();
+    const scan       = document.getElementById('scan').value.trim();
+
+    // 필수 입력 검증
+    if (!reportType) { appendLog('ERROR', '레포트 타입을 선택하세요.'); return; }
+    if (!domain)     { appendLog('ERROR', 'Domain을 입력하세요.'); return; }
+    if (!username)   { appendLog('ERROR', 'Username을 입력하세요.'); return; }
+    if (!apiKey)     { appendLog('ERROR', 'API Key를 입력하세요.'); return; }
+    if (!project)    { appendLog('ERROR', 'Project를 입력하세요.'); return; }
+    if (!scan)       { appendLog('ERROR', 'Scan을 입력하세요.'); return; }
+
+    // 상태 전환
+    isRunning      = true;
+    lastFileName   = '';
+    lastReportType = '';
+    elStatus.className       = 'status-badge running';
+    elStatusText.textContent = '실행 중';
+    elBtnStart.disabled      = true;
+    elBtnDownload.disabled   = true;
+
+    // 터미널 출력
+    appendLog('INFO', '━━ 레포트 생성을 시작합니다... ━━');
+    appendLog('INFO', '레포트 타입 : <strong style="color:var(--accent-purple)">' + escHtml(reportType) + '</strong>');
+    appendLog('INFO', 'API 서버    : <span style="color:var(--accent-green)">' + escHtml(schema) + '://' + escHtml(domain) + '</span>');
+    appendLog('INFO', '사용자      : ' + escHtml(username));
+    appendLog('INFO', 'Project     : ' + escHtml(project));
+    appendLog('INFO', 'Scan        : ' + escHtml(scan));
+    appendLog('INFO', 'config.properties 갱신 후 JAR 실행 중... (완료까지 잠시 기다려 주세요)');
+
+    // ① POST /report/start — 잡 등록 후 jobId 수신
+    var params = new URLSearchParams();
+    params.append('reportType', reportType);
+    params.append('domain',     domain);
+    params.append('schema',     schema);
+    params.append('username',   username);
+    params.append('apiKey',     apiKey);
+    params.append('project',    project);
+    params.append('scan',       scan);
+    params.append('scanCode',   document.getElementById('scanCode').value || '');
+
+    fetch('/report/start', {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body:    params.toString()
+    })
+    .then(function (r) {
+        return r.json().then(function (data) {
+            if (!r.ok || data.error) throw new Error(data.error || ('서버 오류 ' + r.status));
+            return data.jobId;
+        });
+    })
+    .then(function (jobId) {
+        appendLog('INFO', '잡 등록 완료. 실시간 로그 스트리밍 시작...');
+        // ② SSE 연결 — 실시간 로그 수신
+        openEventSource(jobId);
+    })
+    .catch(function (err) {
+        onError(err.message || '알 수 없는 오류');
+    });
+});
+
+/* ══════════════════════════════════════════════════════
+   완료 / 오류 콜백
+══════════════════════════════════════════════════════ */
+function onDone(filename) {
+    isRunning = false;
+    elStatus.className       = 'status-badge done';
+    elStatusText.textContent = '완료';
+    elBtnStart.disabled      = false;
+    elBtnDownload.disabled   = false;   // 재다운로드 활성화
+
+    appendLog('DONE', '레포트 생성 완료! 파일: <strong style="color:var(--accent-green)">' + escHtml(filename || '') + '</strong>');
+    appendLog('INFO', '다운로드 버튼을 눌러 파일을 받으세요.');
+
+    elDownloadHint.innerHTML =
+        '<i class="fa-solid fa-circle-check me-1" style="color:var(--accent-green)"></i>' +
+        '레포트 생성 완료 — <strong>' + escHtml(filename || '') + '</strong> 다운로드 가능';
+}
+
+function onError(msg) {
+    isRunning = false;
+    elStatus.className       = 'status-badge error';
+    elStatusText.textContent = '오류';
+    elBtnStart.disabled      = false;
+
+    appendLog('ERROR', '오류 발생: ' + (msg || '알 수 없는 오류'));
+}
+
+/* ══════════════════════════════════════════════════════
+   SSE — JAR stdout 실시간 스트리밍
+══════════════════════════════════════════════════════ */
+function openEventSource(jobId) {
+    var es = new EventSource('/report/stream/' + jobId);
+    var sseEnded = false;
+
+    // JAR stdout 한 줄 → 터미널 출력
+    es.addEventListener('message', function (e) {
+        appendLog('INFO', escHtml(e.data));
+    });
+
+    // 서버: done 이벤트 { fileName, reportType }
+    es.addEventListener('done', function (e) {
+        sseEnded = true;
+        es.close();
+        var data = JSON.parse(e.data);
+        lastFileName   = data.fileName;
+        lastReportType = data.reportType;
+        onDone(data.fileName);
+    });
+
+    // 서버: error 이벤트 { message }
+    es.addEventListener('error', function (e) {
+        sseEnded = true;
+        es.close();
+        try {
+            var data = JSON.parse(e.data);
+            onError(data.message || '서버 오류');
+        } catch (_) {
+            onError('서버 오류');
+        }
+    });
+
+    // 네트워크 단절 등 연결 레벨 오류
+    es.onerror = function () {
+        if (sseEnded) return;   // done/error 이후 정상 종료면 무시
+        sseEnded = true;
+        es.close();
+        onError('SSE 연결이 끊겼습니다. 서버 상태를 확인하세요.');
+    };
+}
+
+/* ══════════════════════════════════════════════════════
+   📥 결과 파일 다운로드 (서버에서 직접 fetch)
+══════════════════════════════════════════════════════ */
+function triggerDownload(fileName, reportType) {
+    var qs = new URLSearchParams({ fileName: fileName, reportType: reportType });
+    fetch('/report/download?' + qs.toString())
+    .then(function (r) {
+        if (!r.ok) return r.json().then(function (e) { throw new Error(e.error); });
+        var disposition = r.headers.get('Content-Disposition') || '';
+        var m = disposition.match(/filename[^;=\n]*=((['"]).*?\2|[^;\n]*)/);
+        var fn = m ? m[1].replace(/['"]/g, '').trim() : fileName;
+        return r.blob().then(function (blob) { return { blob: blob, filename: fn }; });
+    })
+    .then(function (result) {
+        var url = URL.createObjectURL(result.blob);
+        var a = document.createElement('a');
+        a.href = url; a.download = result.filename;
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+        appendLog('OK', '다운로드 완료: ' + escHtml(result.filename));
+    })
+    .catch(function (err) {
+        appendLog('ERROR', '다운로드 실패: ' + escHtml(err.message || '알 수 없는 오류'));
+    });
+}
+
+elBtnDownload.addEventListener('click', function () {
+    if (!lastFileName || !lastReportType) return;
+    appendLog('INFO', '파일 다운로드 중: ' + escHtml(lastFileName));
+    triggerDownload(lastFileName, lastReportType);
+});
+
+/* ══════════════════════════════════════════════════════
+   로그 지우기
+══════════════════════════════════════════════════════ */
+document.getElementById('btn-clear-log').addEventListener('click', function () {
+    elTerminal.innerHTML = '';
+    appendLog('INFO', '로그가 초기화되었습니다.');
+});
+
+/* ══════════════════════════════════════════════════════
+   API Key 표시/숨김 토글
+══════════════════════════════════════════════════════ */
+document.getElementById('btn-toggle-apikey').addEventListener('click', function () {
+    const input = document.getElementById('apiKey');
+    const icon  = document.getElementById('icon-eye');
+    const isHidden = input.type === 'password';
+    input.type      = isHidden ? 'text'            : 'password';
+    icon.className  = isHidden ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye';
+});
+
+/* ══════════════════════════════════════════════════════
+   커서 깜박임
+══════════════════════════════════════════════════════ */
+setInterval(function () {
+    const c = document.getElementById('cursor');
+    if (c) c.style.visibility = c.style.visibility === 'hidden' ? 'visible' : 'hidden';
+}, 550);
+
+/* ══════════════════════════════════════════════════════
+   Project 자동완성
+══════════════════════════════════════════════════════ */
+(function () {
+    'use strict';
+
+    var projectInput = document.getElementById('project');
+    if (!projectInput) return;
+
+    var dropdown     = null;
+    var fetchTimer   = null;
+    var cacheKey     = null;
+    var cachedList   = null;  // null = 미조회, [] = 조회했으나 없음
+    var activeIdx    = -1;
+
+    /* ── 드롭다운 DOM (최초 1회 생성) ── */
+    function getDropdown() {
+        if (dropdown) return dropdown;
+        dropdown = document.createElement('div');
+        dropdown.id = 'project-dropdown';
+        projectInput.parentElement.appendChild(dropdown);
+        return dropdown;
+    }
+
+    /* ── 각 입력 필드의 .value를 직접 읽는 헬퍼 ── */
+    var elSchema   = document.getElementById('schema');
+    var elDomain   = document.getElementById('domain');
+    var elUsername = document.getElementById('username');
+    var elApiKey   = document.getElementById('apiKey');
+
+    function getSchema()   { return elSchema   ? elSchema.value.trim()   : ''; }
+    function getDomain()   { return elDomain   ? elDomain.value.trim()   : ''; }
+    function getUsername() { return elUsername ? elUsername.value.trim() : ''; }
+    function getApiKey()   { return elApiKey   ? elApiKey.value.trim()   : ''; }
+
+    /* ── 현재 연결 설정으로 캐시 키 생성 ── */
+    function buildCacheKey() {
+        return [getSchema(), getDomain(), getUsername(), getApiKey()].join('|');
+    }
+
+    /* ── 로딩 표시 ── */
+    function showLoading() {
+        var d = getDropdown();
+        d.innerHTML = '<div class="project-ac-msg"><i class="fa-solid fa-spinner fa-spin me-1"></i>프로젝트 조회 중...</div>';
+        d.style.display = 'block';
+    }
+
+    /* ── 에러 표시 ── */
+    function showError(msg) {
+        var d = getDropdown();
+        d.innerHTML = '<div class="project-ac-err"><i class="fa-solid fa-circle-exclamation me-1"></i>' + escHtml(msg) + '</div>';
+        d.style.display = 'block';
+    }
+
+    /* ── 항목 렌더링 ── */
+    function renderItems(items) {
+        var d = getDropdown();
+        activeIdx = -1;
+        d.innerHTML = '';
+
+        if (!items || items.length === 0) {
+            d.innerHTML = '<div class="project-ac-msg">일치하는 프로젝트가 없습니다.</div>';
+            d.style.display = 'block';
+            return;
+        }
+
+        items.forEach(function (proj) {
+            var label = '[' + escHtml(proj.project_code) + '] ' +
+                        escHtml(proj.project_name) +
+                        ' (생성일: ' + escHtml(proj.created) + ')';
+            var el = document.createElement('div');
+            el.className = 'project-ac-item';
+            el.innerHTML = label;
+            el.dataset.projectName = proj.project_name;
+            el.dataset.projectCode = proj.project_code;
+            el.addEventListener('mousedown', function (e) {
+                e.preventDefault();  // blur 방지
+                projectInput.value = proj.project_name;
+                hideDropdown();
+                if (window.__loadScans) window.__loadScans(proj.project_code);
+            });
+            d.appendChild(el);
+        });
+        d.style.display = 'block';
+    }
+
+    /* ── 드롭다운 숨기기 ── */
+    function hideDropdown() {
+        if (dropdown) {
+            dropdown.style.display = 'none';
+            activeIdx = -1;
+        }
+    }
+
+    /* ── 캐시된 목록을 입력값으로 필터링 후 표시 ── */
+    function filterAndRender() {
+        if (cachedList === null) return;
+        var filter = projectInput.value.trim().toLowerCase();
+        var filtered = filter
+            ? cachedList.filter(function (p) {
+                return p.project_name.toLowerCase().includes(filter) ||
+                       p.project_code.toLowerCase().includes(filter);
+              })
+            : cachedList;
+        renderItems(filtered);
+    }
+
+    /* ── FossID API 호출 ── */
+    function fetchProjects() {
+        var schema   = getSchema();
+        var domain   = getDomain();
+        var username = getUsername();
+        var apiKey   = getApiKey();
+
+        if (!schema || !domain || !username || !apiKey) {
+            showError('Domain, Schema, Username, API Key를 먼저 입력하세요.');
+            return;
+        }
+
+        var key = buildCacheKey();
+        if (cachedList !== null && key === cacheKey) {
+            filterAndRender();
+            return;
+        }
+
+        showLoading();
+        cachedList = null;
+        cacheKey   = null;
+
+        var params = new URLSearchParams({
+            schema: schema, domain: domain, username: username, apiKey: apiKey
+        });
+
+        fetch('/api/projects?' + params.toString())
+            .then(function (res) {
+                if (!res.ok) {
+                    return res.json().then(function (e) {
+                        throw new Error(e.error || ('서버 오류 ' + res.status));
+                    });
+                }
+                return res.json();
+            })
+            .then(function (data) {
+                cachedList = Array.isArray(data) ? data : [];
+                cacheKey   = key;
+                filterAndRender();
+            })
+            .catch(function (err) {
+                showError(err.message || 'FossID 프로젝트 조회 실패');
+            });
+    }
+
+    /* ── 키보드 내비게이션 ── */
+    function updateActiveItem() {
+        if (!dropdown) return;
+        var items = dropdown.querySelectorAll('.project-ac-item');
+        items.forEach(function (el, i) {
+            el.classList.toggle('ac-active', i === activeIdx);
+            if (i === activeIdx) el.scrollIntoView({ block: 'nearest' });
+        });
+    }
+
+    /* ── HTML 이스케이프 ── */
+    function escHtml(str) {
+        return String(str)
+            .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    /* ── 이벤트 바인딩 ── */
+    projectInput.addEventListener('focus', function () {
+        fetchProjects();
+    });
+
+    projectInput.addEventListener('input', function () {
+        if (cachedList !== null && buildCacheKey() === cacheKey) {
+            filterAndRender();
+        } else {
+            clearTimeout(fetchTimer);
+            fetchTimer = setTimeout(fetchProjects, 350);
+        }
+    });
+
+    projectInput.addEventListener('keydown', function (e) {
+        if (!dropdown || dropdown.style.display === 'none') return;
+        var items = dropdown.querySelectorAll('.project-ac-item');
+        if (items.length === 0) return;
+
+        if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            activeIdx = Math.min(activeIdx + 1, items.length - 1);
+            updateActiveItem();
+        } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            activeIdx = Math.max(activeIdx - 1, 0);
+            updateActiveItem();
+        } else if (e.key === 'Enter') {
+            e.preventDefault();
+            if (activeIdx >= 0 && items[activeIdx]) {
+                projectInput.value = items[activeIdx].dataset.projectName;
+                hideDropdown();
+                if (window.__loadScans) window.__loadScans(items[activeIdx].dataset.projectCode);
+            }
+        } else if (e.key === 'Escape') {
+            hideDropdown();
+        }
+    });
+
+    document.addEventListener('click', function (e) {
+        if (e.target !== projectInput && (!dropdown || !dropdown.contains(e.target))) {
+            hideDropdown();
+        }
+    });
+
+})();
+
+/* ══════════════════════════════════════════════════════
+   Scan 자동완성
+══════════════════════════════════════════════════════ */
+(function () {
+    'use strict';
+
+    var scanInput = document.getElementById('scan');
+    if (!scanInput) return;
+
+    var dropdown   = null;
+    var cachedList = null;  // null = 미조회
+    var cachedCode = null;  // 어떤 projectCode로 조회한 캐시인지
+    var activeIdx  = -1;
+
+    var elSchema   = document.getElementById('schema');
+    var elDomain   = document.getElementById('domain');
+    var elUsername = document.getElementById('username');
+    var elApiKey   = document.getElementById('apiKey');
+
+    function getSchema()   { return elSchema   ? elSchema.value.trim()   : ''; }
+    function getDomain()   { return elDomain   ? elDomain.value.trim()   : ''; }
+    function getUsername() { return elUsername ? elUsername.value.trim() : ''; }
+    function getApiKey()   { return elApiKey   ? elApiKey.value.trim()   : ''; }
+
+    function getDropdown() {
+        if (dropdown) return dropdown;
+        dropdown = document.createElement('div');
+        dropdown.id = 'scan-dropdown';
+        scanInput.parentElement.appendChild(dropdown);
+        return dropdown;
+    }
+
+    function escHtml(str) {
+        return String(str)
+            .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function showLoading() {
+        var d = getDropdown();
+        d.innerHTML = '<div class="project-ac-msg"><i class="fa-solid fa-spinner fa-spin me-1"></i>스캔 목록 조회 중...</div>';
+        d.style.display = 'block';
+    }
+
+    function showError(msg) {
+        var d = getDropdown();
+        d.innerHTML = '<div class="project-ac-err"><i class="fa-solid fa-circle-exclamation me-1"></i>' + escHtml(msg) + '</div>';
+        d.style.display = 'block';
+    }
+
+    function renderItems(items) {
+        var d = getDropdown();
+        activeIdx = -1;
+        d.innerHTML = '';
+
+        if (!items || items.length === 0) {
+            d.innerHTML = '<div class="project-ac-msg">일치하는 스캔이 없습니다.</div>';
+            d.style.display = 'block';
+            return;
+        }
+
+        items.forEach(function (scan) {
+            var label = '[' + escHtml(scan.code) + '] ' + escHtml(scan.name);
+            var el = document.createElement('div');
+            el.className = 'project-ac-item';
+            el.innerHTML = label;
+            el.dataset.scanCode = scan.code;
+            el.dataset.scanName = scan.name;
+            el.addEventListener('mousedown', function (e) {
+                e.preventDefault();  // blur 방지
+                scanInput.value = scan.name;
+                var hiddenCode = document.getElementById('scanCode');
+                if (hiddenCode) hiddenCode.value = scan.code;
+                hideDropdown();
+            });
+            d.appendChild(el);
+        });
+        d.style.display = 'block';
+    }
+
+    function hideDropdown() {
+        if (dropdown) {
+            dropdown.style.display = 'none';
+            activeIdx = -1;
+        }
+    }
+
+    function filterAndRender() {
+        if (cachedList === null) return;
+        var filter = scanInput.value.trim().toLowerCase();
+        var filtered = filter
+            ? cachedList.filter(function (s) {
+                return s.code.toLowerCase().includes(filter) ||
+                       s.name.toLowerCase().includes(filter);
+              })
+            : cachedList;
+        renderItems(filtered);
+    }
+
+    function fetchScans(projectCode) {
+        var schema   = getSchema();
+        var domain   = getDomain();
+        var username = getUsername();
+        var apiKey   = getApiKey();
+
+        if (!schema || !domain || !username || !apiKey) {
+            showError('연결 정보(Domain, Schema, Username, API Key)를 먼저 입력하세요.');
+            return;
+        }
+
+        if (cachedList !== null && cachedCode === projectCode) {
+            filterAndRender();
+            return;
+        }
+
+        showLoading();
+        cachedList = null;
+        cachedCode = null;
+
+        var params = new URLSearchParams({
+            schema: schema, domain: domain, username: username,
+            apiKey: apiKey, projectCode: projectCode
+        });
+
+        fetch('/api/scans?' + params.toString())
+            .then(function (res) {
+                if (!res.ok) {
+                    return res.json().then(function (e) {
+                        throw new Error(e.error || ('서버 오류 ' + res.status));
+                    });
+                }
+                return res.json();
+            })
+            .then(function (data) {
+                cachedList = Array.isArray(data) ? data : [];
+                cachedCode = projectCode;
+                filterAndRender();
+            })
+            .catch(function (err) {
+                showError(err.message || 'FossID 스캔 조회 실패');
+            });
+    }
+
+    function updateActiveItem() {
+        if (!dropdown) return;
+        var items = dropdown.querySelectorAll('.project-ac-item');
+        items.forEach(function (el, i) {
+            el.classList.toggle('ac-active', i === activeIdx);
+            if (i === activeIdx) el.scrollIntoView({ block: 'nearest' });
+        });
+    }
+
+    /* 프로젝트 드롭다운에서 프로젝트 선택 시 호출 */
+    window.__loadScans = function (projectCode) {
+        cachedList = null;
+        cachedCode = null;
+        scanInput.value = '';
+        fetchScans(projectCode);
+    };
+
+    /* 캐시가 있으면 focus 시 드롭다운 표시 */
+    scanInput.addEventListener('focus', function () {
+        if (cachedList !== null) filterAndRender();
+    });
+
+    /* 타이핑 시 실시간 필터링 */
+    scanInput.addEventListener('input', function () {
+        filterAndRender();
+    });
+
+    /* 키보드 내비게이션 */
+    scanInput.addEventListener('keydown', function (e) {
+        if (!dropdown || dropdown.style.display === 'none') return;
+        var items = dropdown.querySelectorAll('.project-ac-item');
+        if (items.length === 0) return;
+
+        if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            activeIdx = Math.min(activeIdx + 1, items.length - 1);
+            updateActiveItem();
+        } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            activeIdx = Math.max(activeIdx - 1, 0);
+            updateActiveItem();
+        } else if (e.key === 'Enter') {
+            e.preventDefault();
+            if (activeIdx >= 0 && items[activeIdx]) {
+                scanInput.value = items[activeIdx].dataset.scanName;
+                var hiddenCode = document.getElementById('scanCode');
+                if (hiddenCode) hiddenCode.value = items[activeIdx].dataset.scanCode;
+                hideDropdown();
+            }
+        } else if (e.key === 'Escape') {
+            hideDropdown();
+        }
+    });
+
+    document.addEventListener('click', function (e) {
+        if (e.target !== scanInput && (!dropdown || !dropdown.contains(e.target))) {
+            hideDropdown();
+        }
+    });
+
+})();
+
+// Domain preset dropdown
+(function() {
+    const domainInput = document.getElementById('domain');
+    const domainCaret = document.getElementById('domain-caret');
+    const domainDropdown = document.getElementById('domain-dropdown');
+
+    function toggleDomain() {
+        const open = domainDropdown.style.display === 'block';
+        domainDropdown.style.display = open ? 'none' : 'block';
+    }
+    function closeDomain() { domainDropdown.style.display = 'none'; }
+
+    domainCaret.addEventListener('click', function(e) { e.stopPropagation(); toggleDomain(); });
+
+    domainDropdown.querySelectorAll('.domain-ac-item').forEach(function(item) {
+        item.addEventListener('click', function() {
+            domainInput.value = this.dataset.value;
+            closeDomain();
+        });
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!domainCaret.contains(e.target) && !domainDropdown.contains(e.target)) {
+            closeDomain();
+        }
+    });
+})();
+</script>
+
+</body>
+</html>
